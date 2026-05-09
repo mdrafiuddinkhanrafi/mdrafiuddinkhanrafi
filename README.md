@@ -1,6 +1,9 @@
 <h1 align="center">Hi 👋, I'm Md Rafiuddin Khan Rafi</h1>
 <h3 align="center">Computer Science & Engineering Student at Green University of Bangladesh</h3>
-<h3 align="center">Cybersecurity Enthusiast | Aspiring Ethical Hacker | Python Developer</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=900&lines=Cybersecurity+Enthusiast;Aspiring+Ethical+Hacker;Python+Developer;Passionate+About+Digital+Security" />
+</p>
 
 <p align="center">
   <a href="https://tryhackme.com/p/mdrafi991ex">
@@ -20,27 +23,27 @@
 
 - 🎓 CSE Student at **Green University of Bangladesh**
 - 🔐 Passionate about **Cybersecurity, Ethical Hacking & Digital Security**
-- 🐍 Python Developer with interest in simulations, AI, and problem solving
-- 🌐 Familiar with **Linux environments, Networking Fundamentals, and Security Concepts**
-- 🚀 Continuously building practical projects and improving technical skills
-- 🎯 Seeking internship and growth opportunities in **Cybersecurity & Software Engineering**
+- 🐍 Python Developer with growing interest in AI and automation
+- 🌐 Familiar with **Linux, Networking Fundamentals, Security Concepts**
+- 🚀 Building practical projects and improving hands-on technical skills
+- 🎯 Seeking opportunities in **Cybersecurity & Software Engineering**
 
 <br>
 
 ## 🛠 Tech Stack
 
 ### Languages
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=c,java,python,php,javascript" />
 </p>
 
 ### Web Technologies
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js" />
 </p>
 
 ### Database & Tools
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,linux" />
 </p>
 
@@ -104,8 +107,14 @@
 
 ## 🌐 Connect With Me
 
-🔗 TryHackMe: https://tryhackme.com/p/mdrafi991ex
+<p align="left">
+<a href="https://www.linkedin.com/in/md-rafi-4b20562b4" target="blank">
+<img align="center" src="https://skillicons.dev/icons?i=linkedin" height="40" />
+</a>
 
-💼 LinkedIn: https://www.linkedin.com/in/md-rafi-4b20562b4
+<a href="https://tryhackme.com/p/mdrafi991ex" target="blank">
+<img align="center" src="https://img.shields.io/badge/TryHackMe-Profile-red?style=for-the-badge&logo=tryhackme" />
+</a>
+</p>
 
 📧 Email: mdrafikhanu@gmail.com
